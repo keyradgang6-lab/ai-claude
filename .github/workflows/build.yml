@@ -1,8 +1,7 @@
-# Push to trigger build
-git add .github/workflows/build.yml
-git commit -m "Add GitHub Actions build workflow"
-git push
-
-# Create release (triggers release job)
-git tag v1.0.0
-git push --tags
+cd C:\workspace\claudelink
+git init
+git add .
+git commit -m "Claudelink mod v1.0.0 with GitHub Actions"
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/claudelink.git
+git push -u origin main
