@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "claudelink",
+  "version": "1.0.0",
+  "name": "Claudelink",
+  "description": "MCP server mod allowing Claude to control Minecraft client",
+  "authors": ["Claudelink Team"],
+  "contact": {
+    "homepage": "https://github.com/claudelink",
+    "sources": "https://github.com/claudelink/claudelink"
+  },
+  "license": "MIT",
+  "icon": "assets/claudelink/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "com.claudelink.ClaudelinkMod"
+    ],
+    "client": [
+      "com.claudelink.ClaudelinkClient"
+    ]
+  },
+  "mixins": [
+    "claudelink.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

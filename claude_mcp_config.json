@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "claudelink": {
+      "command": "java",
+      "args": [
+        "-jar",
+        "C:\\workspace\\claudelink\\build\\libs\\claudelink-1.0.0.jar"
+      ],
+      "env": {}
+    }
+  }
+}
