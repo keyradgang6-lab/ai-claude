@@ -1,0 +1,8 @@
+# Push to trigger build
+git add .github/workflows/build.yml
+git commit -m "Add GitHub Actions build workflow"
+git push
+
+# Create release (triggers release job)
+git tag v1.0.0
+git push --tags
